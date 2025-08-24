@@ -1,0 +1,9 @@
+Scan Report for 127.0.0.1
+============================================================
+Open Ports:
+ - 135
+ - 445
+
+Vulnerability Findings:
+ - Port 135: RPC - Exposed Windows RPC service
+ - Port 445: SMB - Exposed file sharing, risk of malware/ransomware
